@@ -8,7 +8,6 @@ export default function Navbar() {
 
   return (
     <nav className="w-full flex items-center justify-between px-6 md:px-16 py-6 text-[13px] tracking-widest uppercase font-light relative">
-      {/* LEFT LINKS - desktop */}
       <div className="hidden md:flex gap-10">
         <Link href="/" className="hover:opacity-60 transition-opacity">
           Projets
@@ -21,14 +20,12 @@ export default function Navbar() {
         </Link>
       </div>
 
-      {/* LOGO / TITLE */}
       <div className="text-xl tracking-[0.2em] font-light">
         <Link href="/">
           <img src="/logo.png" alt="Meandtek Logo" className="h-10 w-auto" />
         </Link>
       </div>
 
-      {/* RIGHT LINKS - desktop */}
       <div className="hidden md:flex gap-10">
         <Link href="/presse" className="hover:opacity-60 transition-opacity">
           Presse
@@ -40,8 +37,6 @@ export default function Navbar() {
           Contact
         </Link>
       </div>
-
-      {/* Hamburger menu - mobile */}
       <div className="md:hidden flex items-center">
         <button
           onClick={() => setIsOpen(!isOpen)}
@@ -66,7 +61,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile menu overlay */}
       <div
         className={`fixed top-0 left-0 w-full h-screen bg-white flex flex-col justify-center items-center gap-8 z-50 transition-transform duration-300 ${
           isOpen ? "translate-x-0" : "translate-x-full"

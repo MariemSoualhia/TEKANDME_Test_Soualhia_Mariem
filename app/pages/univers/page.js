@@ -18,10 +18,21 @@ export default function HeroUnivers() {
             <p
               className="text-center"
               style={{
+                width: "683px",
+                height: "30px",
+                left: "379px",
+
+                opacity: 1,
+
                 fontFamily: "PP Eiko",
                 fontWeight: 500,
+                fontStyle: "Medium",
                 fontSize: "20px",
                 lineHeight: "30px",
+                textTransform: "uppercase",
+                leadingTrim: "NONE",
+                letterSpacing: "0%",
+                textAlign: "center",
                 textTransform: "uppercase",
               }}
             >
@@ -31,6 +42,12 @@ export default function HeroUnivers() {
             <p
               className="mt-3"
               style={{
+                width: "49px",
+                height: "12px",
+                left: "696px",
+
+                opacity: 1,
+
                 fontFamily: "PP Eiko",
                 fontWeight: 300,
                 fontSize: "16px",
@@ -50,9 +67,15 @@ export default function HeroUnivers() {
               transform: "translateX(-50%)",
               fontFamily: "PP Eiko",
               fontWeight: 500,
+              fontStyle: "Medium",
               fontSize: "15px",
               lineHeight: "15px",
               textTransform: "uppercase",
+
+              leadingTrim: "NONE",
+
+              letterSpacing: "0%",
+              textAlign: "right",
             }}
           >
             Scroll Down
@@ -80,6 +103,13 @@ export default function HeroUnivers() {
                 fontSize: "20px",
                 lineHeight: "30px",
                 textTransform: "uppercase",
+
+                fontStyle: "Medium",
+
+                leadingTrim: "NONE",
+
+                letterSpacing: "0%",
+                textAlign: "center",
               }}
             >
               Une alliance entre tradition et excellence artisanale
@@ -90,7 +120,12 @@ export default function HeroUnivers() {
               style={{
                 fontFamily: "PP Eiko",
                 fontWeight: 300,
-                fontSize: "14px",
+                fontSize: "15px",
+                fontStyle: "Light",
+
+                leadingTrim: "NONE",
+                lineHeight: "12px",
+                letterSpacing: "0%",
               }}
             >
               L’univers
@@ -110,6 +145,13 @@ export default function HeroUnivers() {
               fontSize: "10px",
               lineHeight: "15px",
               textTransform: "uppercase",
+
+              fontStyle: "Medium",
+
+              leadingTrim: "NONE",
+
+              letterSpacing: "0%",
+              textAlign: "right",
             }}
           >
             Scroll Down
@@ -122,12 +164,11 @@ export default function HeroUnivers() {
           <div
             className="w-[407px]"
             style={{
-              width: "380px",
-              height: "200px",
               width: "407px",
               height: "186px",
 
               left: "70px",
+
               angle: "0 deg",
               opacity: 1,
 
@@ -135,6 +176,12 @@ export default function HeroUnivers() {
               fontWeight: 325,
               fontSize: "15px",
               lineHeight: "20px",
+
+              fontStyle: "Light",
+
+              leadingTrim: "NONE",
+
+              letterSpacing: "0%",
             }}
           >
             Exquisse est un atelier de design d'intérieur et de création
@@ -229,10 +276,21 @@ export default function HeroUnivers() {
             style={{
               width: "380px",
               height: "200px",
+
+              left: "30px",
+              angle: "0 deg",
+              opacity: 1,
+
               fontFamily: "Helvetica Now Display",
               fontWeight: 325,
               fontSize: "16px",
               lineHeight: "20px",
+
+              fontStyle: "Light",
+
+              leadingTrim: "NONE",
+
+              letterSpacing: "0%",
             }}
           >
             Exquisse est un atelier de design d'intérieur et de création
@@ -315,8 +373,17 @@ export default function HeroUnivers() {
       </div>
 
       <div className="relative w-full mt-16 flex flex-col md:flex-row gap-4 md:gap-8 items-start px-4 md:px-20">
-        <div className="hidden md:flex w-full gap-8">
-          <div className="relative w-[438px] h-[525px]">
+        <div className="hidden md:flex w-full gap-12">
+          <div
+            className="relative w-[438px] h-[525px]"
+            style={{
+              width: "438px",
+              height: "525px",
+
+              angle: "0 deg",
+              opacity: 1,
+            }}
+          >
             <p
               className="absolute -top-5 left-0"
               style={{
@@ -338,10 +405,23 @@ export default function HeroUnivers() {
           <div
             className="w-[323px]"
             style={{
+              width: "323px",
+              height: "120",
+              left: "578px",
+
+              angle: "0 deg",
+              opacity: 1,
+
               fontFamily: "Helvetica Now Display",
               fontWeight: 325,
               fontSize: "15px",
               lineHeight: "20px",
+
+              fontStyle: "Light",
+
+              leadingTrim: "NONE",
+
+              letterSpacing: "0%",
             }}
           >
             Chaque projet Exquisse est une histoire sur mesure et conçu en
@@ -350,7 +430,13 @@ export default function HeroUnivers() {
             manière d’habiter, de vos émotions, de votre vision.
           </div>
 
-          <div className="relative w-[403px] h-[287px]">
+          <div
+            className="relative w-[403px] h-[287px]"
+            style={{
+              width: "403px",
+              height: "287",
+            }}
+          >
             <p
               className="absolute -top-5 left-0"
               style={{
@@ -366,6 +452,9 @@ export default function HeroUnivers() {
               alt="Projet Exquisse 2"
               fill
               className="object-cover"
+              style={{
+                clipPath: "polygon(0 0, 100% 0, 100% 100%, 40% 100%, 0 90%)",
+              }}
             />
           </div>
         </div>
@@ -727,6 +816,7 @@ export default function HeroUnivers() {
               fontFamily: "Helvetica Now Display",
               fontWeight: 325,
               fontSize: "15px",
+              fontStyle: "Light",
               lineHeight: "20px",
               marginTop: "20px",
             }}
